@@ -1,0 +1,4 @@
+[
+  {"tools":["read","find"],"nextCursor":"A"},
+  {"cursor":"A","tools":["count"]}
+]
