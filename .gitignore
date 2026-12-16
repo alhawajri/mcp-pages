@@ -1,1 +1,7 @@
 graphify-out/
+
+__pycache__/
+*.json
+!complete.json
+!short.json
+.env*

@@ -2,6 +2,8 @@
 
 Before comparing two tool inventories, check that each walk followed its continuations. This small offline diagnostic takes a reduced record from one MCP tools/list session. No dependencies beyond Python 3.10+. MIT.
 
+Extract the archive, open a terminal in its root and run each command separately. No installation or server is required.
+
     python pages.py short.json
     python pages.py complete.json
     python test_pages.py
